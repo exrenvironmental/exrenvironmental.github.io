@@ -1,631 +1,933 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Chelsea Barrios-Sjoblom - Digital Business Card</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght=300;400;600;700&family=Orbitron:wght=400;700;900&display=swap" rel="stylesheet"/>
-  
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EXR | Efficient Environmental Services | Family-Owned Since 1967</title>
+<meta name="description" content="EXR (Efficient Environmental Services) is a family-owned medical and hazardous waste transporter serving Southern California since 1967. Medical waste disposal, expired pharmaceuticals, hazardous waste, OSHA training, compliance support, document destruction, and trauma scene remediation.">
+<meta name="theme-color" content="#C8102E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%23C8102E%22/%3E%3Ctext x=%2250%22 y=%2272%22 font-size=%2266%22 text-anchor=%22middle%22 fill=%22white%22%3E%E2%98%A3%3C/text%3E%3C/svg%3E">
+<link rel="canonical" href="https://www.exrmedwaste.com/">
 
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+<!-- Fonts & Icons -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<!-- AOS (scroll animations) & Swiper (carousel) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
 
-    :root {
-      --primary-color: #7c3aed;
-      --secondary-color: #06b6d4;
-      /* Theme overrides for the n8n chat window */
-      --n8n-chat-primary-color: #7c3aed;
-      --n8n-chat-background-color: #0b1329;
-      --n8n-chat-text-color: #ffffff;
-    }
+<style>
+/* ============ DESIGN SYSTEM ============ */
+:root{
+  --forest:#1A1A1A;
+  --forest-dark:#0F0F0F;
+  --sage:#B9AEAB;
+  --sage-light:#F1E4E3;
+  --cream:#FAF7F5;
+  --sand:#F2EBE9;
+  --clay:#C8102E;
+  --clay-dark:#9C0B22;
+  --ink:#2B2A26;
+  --muted:#5F5B53;
+  --white:#FFFFFF;
+  --radius-sm:12px;
+  --radius:22px;
+  --radius-lg:36px;
+  --shadow:0 10px 30px rgba(17,17,17,.10);
+  --shadow-lg:0 20px 50px rgba(17,17,17,.18);
+  --font-head:'Fraunces', Georgia, serif;
+  --font-body:'Source Sans 3', system-ui, -apple-system, sans-serif;
+  --max:1180px;
+  --ease:cubic-bezier(.22,.8,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--font-body);color:var(--ink);background:var(--cream);line-height:1.65;font-size:1.0625rem;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--font-head);line-height:1.15;color:var(--forest-dark);font-weight:600}
+.container{width:min(var(--max),92%);margin-inline:auto}
+section{padding:96px 0;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--clay);margin-bottom:.9rem}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--clay);border-radius:2px}
+.section-title{font-size:clamp(2rem,4vw,2.9rem);margin-bottom:1rem}
+.section-lead{color:var(--muted);max-width:640px;font-size:1.12rem}
+.center{text-align:center}
+.center .section-lead{margin-inline:auto}
+.center .eyebrow::before{display:none}
 
-    body {
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      background: #020818;
-      font-family: 'Inter', sans-serif;
-      overflow: hidden;
-      gap: 20px;
-    }
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 1.7rem;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:1rem;font-family:var(--font-body);transition:transform .3s var(--ease),box-shadow .3s var(--ease),background .3s}
+.btn-primary{background:var(--clay);color:var(--white);box-shadow:0 8px 22px rgba(200,16,46,.35)}
+.btn-primary:hover{background:var(--clay-dark);transform:translateY(-3px);box-shadow:0 14px 30px rgba(200,16,46,.42)}
+.btn-ghost{border-color:var(--forest);color:var(--forest);background:transparent}
+.btn-ghost:hover{background:var(--forest);color:var(--white);transform:translateY(-3px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
 
-    /* ── Hide the default n8n floating launcher button ── */
-    .n8n-chat-widget .n8n-chat-button {
-      display: none !important;
-    }
+/* ============ NAV ============ */
+.nav{position:fixed;inset:0 0 auto 0;z-index:100;transition:background .35s,box-shadow .35s,padding .35s;padding:20px 0}
+.nav.scrolled{border-top:4px solid var(--clay);background:rgba(250,247,245,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 4px 20px rgba(0,0,0,.06);padding:12px 0}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.logo{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+.logo-mark{width:46px;height:46px;border-radius:14px;background:var(--clay);color:#fff;display:grid;place-items:center;font-size:1.45rem;box-shadow:inset 0 -4px 0 rgba(0,0,0,.2);transition:transform .6s var(--ease)}
+.logo:hover .logo-mark{transform:rotate(120deg)}
+.logo-text{line-height:1.1}
+.logo-text strong{display:block;font-family:var(--font-head);font-size:1.15rem;color:var(--forest-dark)}
+.logo-text span{font-size:.75rem;color:var(--muted);letter-spacing:.04em}
+.nav-links{display:flex;gap:.3rem;list-style:none;align-items:center}
+.nav-links a{text-decoration:none;font-weight:600;font-size:.95rem;padding:.5rem .85rem;border-radius:999px;color:var(--ink);transition:background .25s,color .25s}
+.nav-links a:hover{background:var(--sage-light)}
+.nav-links a.active{background:var(--forest);color:var(--cream)}
+.nav-cta{margin-left:.6rem}
+.nav-toggle{display:none;background:none;border:0;font-size:1.5rem;color:var(--forest);cursor:pointer;padding:.4rem}
 
-    /* ── Color Customizer Panel ── */
-    .color-panel {
-      z-index: 20;
-      display: flex;
-      gap: 15px;
-      align-items: center;
-      padding: 10px 20px;
-      border-radius: 16px;
-      background: rgba(255, 255, 255, 0.05);
-      backdrop-filter: blur(12px);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
-      margin-bottom: 10px;
-    }
+/* ============ HERO ============ */
+.hero{min-height:100vh;display:flex;align-items:center;padding:130px 0 90px;overflow:hidden;background:
+  radial-gradient(1200px 600px at 85% 10%, rgba(200,16,46,.10), transparent 60%),
+  radial-gradient(900px 500px at 0% 100%, rgba(200,16,46,.14), transparent 60%),
+  var(--cream)}
+.blob{position:absolute;border-radius:50%;filter:blur(2px);opacity:.55;will-change:transform;pointer-events:none}
+.blob.b1{width:420px;height:420px;background:var(--sage-light);top:8%;right:-120px;border-radius:58% 42% 55% 45%/50% 55% 45% 50%;animation:morph 14s ease-in-out infinite}
+.blob.b2{width:260px;height:260px;background:#F8DADD;bottom:6%;left:-80px;border-radius:45% 55% 40% 60%/55% 45% 55% 45%;animation:morph 18s ease-in-out infinite reverse}
+.blob.b3{width:120px;height:120px;background:var(--sage);opacity:.25;top:22%;left:46%;animation:float 9s ease-in-out infinite}
+@keyframes morph{0%,100%{border-radius:58% 42% 55% 45%/50% 55% 45% 50%}50%{border-radius:42% 58% 45% 55%/55% 45% 55% 45%}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-24px)}}
+.hero-bio{position:absolute;right:-6%;top:50%;font-size:min(46vw,620px);color:var(--clay);opacity:.05;transform:translateY(-50%);animation:spin-bio 90s linear infinite;pointer-events:none;z-index:1}
+@keyframes spin-bio{to{transform:translateY(-50%) rotate(360deg)}}
+.why-bio{position:absolute;left:-120px;bottom:-120px;font-size:460px;color:#fff;opacity:.035;pointer-events:none}
+.leaf{position:absolute;color:var(--sage);opacity:.35;pointer-events:none;animation:drift linear infinite}
+@keyframes drift{0%{transform:translateY(-10vh) rotate(0deg);opacity:0}10%{opacity:.35}90%{opacity:.35}100%{transform:translateY(110vh) rotate(360deg);opacity:0}}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3.5rem;align-items:center;position:relative;z-index:2}
+.badge{display:inline-flex;align-items:center;gap:.55rem;background:var(--white);border:1px solid var(--sage-light);padding:.45rem 1rem;border-radius:999px;font-weight:600;font-size:.9rem;color:var(--forest);box-shadow:var(--shadow);margin-bottom:1.4rem}
+.badge i{color:var(--clay)}
+.hero h1{font-size:clamp(2.5rem,5.6vw,4.3rem);margin-bottom:1.1rem;letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:var(--clay)}
+.typewriter{font-family:var(--font-head);font-size:clamp(1.25rem,2.4vw,1.7rem);color:var(--clay);min-height:2.4em;margin-bottom:1.3rem;font-weight:500}
+.typewriter .cursor{display:inline-block;width:3px;height:1.05em;background:var(--clay);margin-left:4px;vertical-align:-3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:560px;margin-bottom:2rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:1rem}
+.hero-phone{margin-top:1.6rem;display:flex;align-items:center;gap:.7rem;color:var(--muted);font-weight:600}
+.hero-phone a{color:var(--forest-dark);text-decoration:none;font-size:1.15rem}
+.hero-phone a:hover{color:var(--clay)}
+.hero-card{background:rgba(255,255,255,.75);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.9);border-radius:var(--radius-lg);padding:2.2rem;box-shadow:var(--shadow-lg);position:relative}
+.hero-card h3{font-size:1.35rem;margin-bottom:1.2rem}
+.hero-card ul{list-style:none;display:grid;gap:.9rem}
+.hero-card li{display:flex;gap:.85rem;align-items:flex-start}
+.hero-card li i{width:38px;height:38px;flex:0 0 38px;display:grid;place-items:center;border-radius:12px;background:var(--sage-light);color:var(--forest)}
+.hero-card li strong{display:block;color:var(--forest-dark)}
+.hero-card li span{font-size:.94rem;color:var(--muted)}
+.hero-stamp{position:absolute;top:-26px;right:-18px;width:104px;height:104px;border-radius:50%;background:var(--clay);color:var(--white);display:grid;place-items:center;text-align:center;font-family:var(--font-head);font-weight:700;line-height:1.05;box-shadow:0 12px 26px rgba(200,16,46,.4);animation:spin-slow 24s linear infinite}
+.hero-stamp span{display:block;font-size:.68rem;letter-spacing:.12em;font-family:var(--font-body);font-weight:700}
+.hero-stamp b{font-size:1.55rem}
+.hero-stamp div{animation:spin-slow 24s linear infinite reverse}
+@keyframes spin-slow{to{transform:rotate(360deg)}}
+.scroll-cue{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);color:var(--forest);font-size:1.3rem;animation:float 2.4s ease-in-out infinite;z-index:2;text-decoration:none}
 
-    .color-panel label {
-      font-family: 'Orbitron', sans-serif;
-      font-size: 11px;
-      color: rgba(255, 255, 255, 0.7);
-      letter-spacing: 1px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
+/* ============ ABOUT ============ */
+.about{background:var(--white);border-radius:var(--radius-lg) var(--radius-lg) 0 0}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:center}
+.photo-frame{position:relative;aspect-ratio:4/5;max-width:440px;margin-inline:auto;width:100%}
+.photo-frame .shape{position:absolute;inset:0;border-radius:46% 54% 40% 60%/52% 40% 60% 48%;background:linear-gradient(150deg,var(--forest) 0%,var(--clay) 100%);display:grid;place-items:center;overflow:hidden;box-shadow:var(--shadow-lg)}
+.photo-frame .shape .ph{color:rgba(250,246,239,.92);text-align:center;padding:2rem}
+.photo-frame .shape .ph i{font-size:3.6rem;margin-bottom:.8rem;display:block}
+.photo-frame .shape .ph small{display:block;opacity:.8;font-size:.85rem;margin-top:.4rem}
+.photo-frame .ring{position:absolute;inset:-18px;border:2px dashed var(--sage);border-radius:42% 58% 46% 54%/50% 46% 54% 50%;animation:spin-slow 60s linear infinite;opacity:.6}
+.photo-frame .since{position:absolute;bottom:4%;left:-6%;background:var(--cream);border-radius:var(--radius);padding:1rem 1.3rem;box-shadow:var(--shadow-lg);display:flex;gap:.8rem;align-items:center}
+.photo-frame .since i{color:var(--clay);font-size:1.5rem}
+.photo-frame .since strong{font-family:var(--font-head);font-size:1.4rem;color:var(--forest-dark);display:block;line-height:1}
+.photo-frame .since span{font-size:.85rem;color:var(--muted)}
+.about-copy p{color:var(--muted);margin-bottom:1.1rem}
+.about-copy p.big{font-size:1.2rem;color:var(--ink)}
+.timeline{list-style:none;margin:1.8rem 0 1.6rem;border-left:2px solid var(--sage-light);padding-left:1.4rem;display:grid;gap:1.1rem}
+.timeline li{position:relative}
+.timeline li::before{content:"";position:absolute;left:calc(-1.4rem - 7px);top:.45rem;width:12px;height:12px;border-radius:50%;background:var(--clay);box-shadow:0 0 0 4px var(--white)}
+.timeline b{font-family:var(--font-head);color:var(--forest);font-size:1.1rem;margin-right:.4rem}
+.timeline span{color:var(--muted)}
+.mission{background:var(--sand);border-radius:var(--radius);padding:1.4rem 1.6rem;border-left:5px solid var(--clay)}
+.mission p{margin:0;color:var(--ink);font-family:var(--font-head);font-size:1.15rem;font-style:italic}
+.mission small{display:block;margin-top:.5rem;color:var(--muted);font-style:normal;font-family:var(--font-body)}
 
-    .color-panel input[type="color"] {
-      -webkit-appearance: none;
-      border: none;
-      width: 24px; height: 24px;
-      border-radius: 50%;
-      cursor: pointer;
-      background: none;
-    }
+/* ============ SERVICES ============ */
+.services{background:var(--white)}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;margin-top:3rem}
+.service-card{background:var(--cream);border-radius:var(--radius);padding:2rem 1.8rem;position:relative;overflow:hidden;border:1px solid transparent;transition:transform .45s var(--ease),box-shadow .45s var(--ease),border-color .45s}
+.service-card::after{content:"";position:absolute;width:180px;height:180px;border-radius:50%;background:var(--sage-light);top:-90px;right:-90px;transition:transform .6s var(--ease);z-index:0}
+.service-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg);border-color:var(--sage-light)}
+.service-card:hover::after{transform:scale(2.6)}
+.service-card > *{position:relative;z-index:1}
+.service-icon{width:62px;height:62px;border-radius:18px;background:var(--forest);color:var(--cream);display:grid;place-items:center;font-size:1.5rem;margin-bottom:1.3rem;transition:transform .45s var(--ease),background .45s}
+.service-card:hover .service-icon{transform:rotate(-8deg) scale(1.08);background:var(--clay)}
+.service-card h3{font-size:1.35rem;margin-bottom:.6rem}
+.service-card p{color:var(--muted);font-size:1rem;margin-bottom:1rem}
+.service-card ul{list-style:none;display:grid;gap:.35rem;font-size:.95rem}
+.service-card ul li{display:flex;gap:.5rem;align-items:baseline}
+.service-card ul li i{color:var(--sage);font-size:.8rem}
+.service-card .more{display:inline-flex;align-items:center;gap:.4rem;margin-top:1.2rem;font-weight:700;color:var(--clay);text-decoration:none;font-size:.95rem}
+.service-card .more i{transition:transform .3s}
+.service-card:hover .more i{transform:translateX(5px)}
 
-    .color-panel input[type="color"]::-webkit-color-swatch-wrapper { padding: 0; }
-    .color-panel input[type="color"]::-webkit-color-swatch {
-      border: 1px solid rgba(255, 255, 255, 0.3);
-      border-radius: 50%;
-    }
+/* ============ WHY US ============ */
+.why{background:var(--forest);color:var(--cream);overflow:hidden}
+.why h2,.why h3{color:var(--cream)}
+.why .eyebrow{color:#FF5A66}
+.why .eyebrow::before{background:#FF5A66}
+.why .section-lead{color:rgba(250,246,239,.78)}
+.why-pattern{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1.5px,transparent 1.5px);background-size:26px 26px;pointer-events:none}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin:3rem 0 3.5rem;position:relative}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:1.8rem 1.2rem;text-align:center;transition:transform .4s var(--ease),background .4s}
+.stat:hover{transform:translateY(-6px);background:rgba(255,255,255,.12)}
+.stat .num{font-family:var(--font-head);font-size:clamp(2.4rem,4.5vw,3.3rem);font-weight:700;color:var(--white);line-height:1}
+.stat .num .suffix{color:#FF5A66}
+.stat .label{margin-top:.6rem;color:rgba(250,246,239,.8);font-weight:600;font-size:.98rem}
+.diff-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;position:relative}
+.diff{padding:2rem;border-radius:var(--radius);background:var(--cream);color:var(--ink);transition:transform .45s var(--ease),box-shadow .45s}
+.diff:hover{transform:translateY(-8px);box-shadow:0 20px 40px rgba(0,0,0,.25)}
+.diff h3{color:var(--forest-dark);font-size:1.3rem;margin:1rem 0 .6rem}
+.diff p{color:var(--muted)}
+.diff .d-icon{width:56px;height:56px;border-radius:50%;background:#F8DADD;color:var(--clay-dark);display:grid;place-items:center;font-size:1.35rem}
 
-    /* ── Animated background ── */
-    .bg { position: fixed; inset: 0; z-index: 0; overflow: hidden; }
+/* ============ SERVICE AREA ============ */
+.area{background:var(--cream)}
+.area-wrap{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.counties{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.county{display:inline-flex;align-items:center;gap:.5rem;background:var(--white);border:1px solid var(--sage-light);padding:.6rem 1.1rem;border-radius:999px;font-weight:600;color:var(--forest-dark);transition:all .3s var(--ease);cursor:default}
+.county i{color:var(--clay)}
+.county:hover{background:var(--forest);color:var(--cream);transform:translateY(-3px)}
+.county:hover i{color:#FF5A66}
+.map-card{border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-lg);background:var(--white);aspect-ratio:4/3;border:6px solid var(--white)}
+.map-card iframe{width:100%;height:100%;border:0;display:block}
 
-    .bg-orb {
-      position: absolute;
-      border-radius: 50%;
-      filter: blur(80px);
-      opacity: .55;
-      animation: drift 12s ease-in-out infinite alternate;
-    }
+/* ============ TESTIMONIALS ============ */
+.testimonials{background:var(--sand)}
+.swiper{padding:2.5rem .5rem 3.5rem !important}
+.t-card{background:var(--white);border-radius:var(--radius);padding:2.4rem;box-shadow:var(--shadow);height:auto;position:relative}
+.t-card .quote-mark{font-family:var(--font-head);font-size:5rem;line-height:.6;color:var(--sage-light);position:absolute;top:1.6rem;right:1.8rem}
+.t-card .stars{color:var(--clay);margin-bottom:1rem;letter-spacing:.15em}
+.t-card blockquote{font-size:1.12rem;color:var(--ink);margin-bottom:1.5rem;font-style:italic}
+.t-person{display:flex;align-items:center;gap:.9rem}
+.t-avatar{width:48px;height:48px;border-radius:50%;background:var(--forest);color:var(--cream);display:grid;place-items:center;font-weight:700;font-family:var(--font-head)}
+.t-person strong{display:block;color:var(--forest-dark)}
+.t-person span{font-size:.9rem;color:var(--muted)}
+.t-card blockquote{min-height:3.4em}
+.placeholder-tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:#FCE4E6;color:var(--clay-dark);padding:.2rem .6rem;border-radius:6px;margin-bottom:.8rem}
+.swiper-pagination-bullet{background:var(--forest) !important}
+.swiper-pagination-bullet-active{background:var(--clay) !important;width:24px !important;border-radius:6px !important}
 
-    .bg-orb:nth-child(1) {
-      width: 520px; height: 520px;
-      background: radial-gradient(circle, var(--primary-color), #4f46e5);
-      top: -120px; left: -100px; animation-delay: 0s;
-    }
+/* ============ GALLERY ============ */
+.gallery{background:var(--white)}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:1rem;margin-top:3rem}
+.g-item{border-radius:var(--radius);overflow:hidden;position:relative;cursor:pointer;border:0;padding:0;font:inherit;text-align:left;display:block;width:100%}
+.g-item.wide{grid-column:span 2}
+.g-item.tall{grid-row:span 2}
+.g-item .g-fill{position:absolute;inset:0;display:grid;place-items:center;color:rgba(255,255,255,.9);font-size:2.6rem;transition:transform .6s var(--ease)}
+.g-item img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.g-item:hover .g-fill,.g-item:hover img{transform:scale(1.08)}
+.g-item .g-cap{position:absolute;left:0;right:0;bottom:0;padding:1rem 1.2rem;color:var(--white);font-weight:700;background:linear-gradient(transparent,rgba(0,0,0,.55));transform:translateY(6px);opacity:.92;transition:transform .4s,opacity .4s}
+.g-item:hover .g-cap{transform:translateY(0);opacity:1}
+.g1 .g-fill{background:linear-gradient(140deg,#0F0F0F,#3A3A3A)}
+.g2 .g-fill{background:linear-gradient(140deg,#9C0B22,#C8102E)}
+.g3 .g-fill{background:linear-gradient(140deg,#3A3A3A,#6B6464)}
+.g4 .g-fill{background:linear-gradient(140deg,#C8102E,#E2394F)}
+.g5 .g-fill{background:linear-gradient(140deg,#1A1A1A,#C8102E)}
+.g6 .g-fill{background:linear-gradient(140deg,#5A0612,#9C0B22)}
+.lightbox{position:fixed;inset:0;background:rgba(20,30,26,.88);z-index:300;display:none;align-items:center;justify-content:center;padding:4vh 4vw}
+.lightbox.open{display:flex;animation:fade .3s ease}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.lb-content{max-width:900px;width:100%;border-radius:var(--radius);overflow:hidden;background:var(--white);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.lb-visual{aspect-ratio:16/10;display:grid;place-items:center;color:rgba(255,255,255,.92);font-size:5rem;position:relative}
+.lb-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lb-text{padding:1.3rem 1.6rem}
+.lb-text h3{font-size:1.3rem}
+.lb-text p{color:var(--muted)}
+.lb-btn{position:absolute;background:var(--white);border:0;width:48px;height:48px;border-radius:50%;font-size:1.1rem;cursor:pointer;color:var(--forest-dark);box-shadow:var(--shadow);transition:transform .25s}
+.lb-btn:hover{transform:scale(1.1)}
+.lb-close{top:22px;right:22px}
+.lb-prev{left:22px;top:50%;margin-top:-24px}
+.lb-next{right:22px;top:50%;margin-top:-24px}
 
-    .bg-orb:nth-child(2) {
-      width: 400px; height: 400px;
-      background: radial-gradient(circle, var(--secondary-color), #0ea5e9);
-      bottom: -80px; right: -80px; animation-delay: -4s;
-    }
+/* ============ CONTACT ============ */
+.contact{background:var(--cream)}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem;margin-top:3rem;align-items:start}
+.contact-info{background:var(--forest);color:var(--cream);border-radius:var(--radius-lg);padding:2.6rem;position:relative;overflow:hidden}
+.contact-info::before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:rgba(255,255,255,.06);bottom:-90px;right:-90px}
+.contact-info h3{color:var(--cream);font-size:1.6rem;margin-bottom:.6rem}
+.contact-info > p{color:rgba(250,246,239,.8);margin-bottom:2rem}
+.c-row{display:flex;gap:1rem;align-items:center;margin-bottom:1.3rem;text-decoration:none;position:relative}
+.c-row i{width:50px;height:50px;flex:0 0 50px;border-radius:16px;background:rgba(255,255,255,.1);display:grid;place-items:center;font-size:1.15rem;color:#FF5A66;transition:background .3s,transform .3s}
+a.c-row:hover i{background:var(--clay);color:var(--white);transform:rotate(-6deg)}
+.c-row small{display:block;color:rgba(250,246,239,.65);font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+.c-row strong{font-size:1.1rem;word-break:break-word}
+.form-card{background:var(--white);border-radius:var(--radius-lg);padding:2.6rem;box-shadow:var(--shadow-lg)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.field{margin-bottom:1.1rem}
+.field label{display:block;font-weight:700;font-size:.92rem;margin-bottom:.4rem;color:var(--forest-dark)}
+.field input,.field select,.field textarea{width:100%;padding:.9rem 1rem;border:2px solid var(--sand);border-radius:var(--radius-sm);font:inherit;background:var(--cream);color:var(--ink);transition:border-color .25s,background .25s}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--sage);background:var(--white);outline:none}
+.field textarea{min-height:130px;resize:vertical}
+.form-note{font-size:.88rem;color:var(--muted);margin-top:.9rem}
+.form-status{margin-top:1rem;font-weight:600;color:var(--forest);display:none}
 
-    .bg-orb:nth-child(3) {
-      width: 300px; height: 300px;
-      background: radial-gradient(circle, #f0abfc, var(--primary-color));
-      top: 50%; left: 60%; animation-delay: -8s;
-    }
+/* ============ FOOTER ============ */
+footer{background:var(--forest-dark);color:rgba(250,246,239,.8);padding:70px 0 30px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2.5rem}
+footer .logo-mark{background:var(--clay);color:#fff}
+footer .logo-text strong{color:var(--cream)}
+footer .logo-text span{color:rgba(250,246,239,.65)}
+footer h4{color:var(--cream);font-size:1.1rem;margin-bottom:1rem}
+footer ul{list-style:none;display:grid;gap:.5rem}
+footer a{text-decoration:none;transition:color .25s}
+footer a:hover{color:#FF5A66}
+.footer-about{margin-top:1.1rem;font-size:.96rem;max-width:320px}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:3rem;padding-top:1.5rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.9rem}
+.to-top{position:fixed;right:22px;bottom:22px;width:50px;height:50px;border-radius:50%;background:var(--clay);color:var(--white);border:0;cursor:pointer;box-shadow:0 10px 24px rgba(200,16,46,.4);opacity:0;pointer-events:none;transform:translateY(20px);transition:all .35s var(--ease);z-index:90;font-size:1.1rem}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
 
-    @keyframes drift {
-      from { transform: translate(0, 0) scale(1); }
-      to   { transform: translate(40px, 30px) scale(1.12); }
-    }
+/* ============ INDUSTRIES / LICENSES / FAQ ============ */
+.industries{margin-top:3.5rem;text-align:center}
+.industries h3{font-size:1.3rem;margin-bottom:1.2rem}
+.ind-list{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem}
+.ind-list span{display:inline-flex;align-items:center;gap:.55rem;background:var(--sand);padding:.7rem 1.2rem;border-radius:999px;font-weight:600;color:var(--forest-dark);transition:transform .3s var(--ease),background .3s}
+.ind-list span i{color:var(--clay)}
+.ind-list span:hover{transform:translateY(-3px);background:var(--sage-light)}
+.licenses{margin-top:3rem;position:relative;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius-lg);padding:2.2rem}
+.licenses h3{font-size:1.35rem;margin-bottom:1.4rem;display:flex;align-items:center;gap:.6rem}
+.licenses h3 i{color:#FF5A66}
+.lic-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.lic-grid div{background:rgba(0,0,0,.14);border-radius:var(--radius-sm);padding:1rem 1.1rem}
+.lic-grid small{display:block;color:rgba(250,246,239,.7);font-size:.82rem;line-height:1.35;margin-bottom:.3rem}
+.lic-grid strong{color:var(--white);font-size:1.1rem;letter-spacing:.03em}
+.licenses > p{margin-top:1.2rem;color:rgba(250,246,239,.78);font-size:.96rem}
+.faq{background:var(--white)}
+.faq-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:3.5rem;align-items:start}
+.faq-list{display:grid;gap:.8rem}
+.faq-list details{background:var(--cream);border-radius:var(--radius-sm);border:1px solid var(--sand);transition:background .3s,box-shadow .3s}
+.faq-list details[open]{background:var(--white);box-shadow:var(--shadow);border-color:var(--sage-light)}
+.faq-list summary{cursor:pointer;list-style:none;padding:1.1rem 1.3rem;font-weight:700;color:var(--forest-dark);display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:"+";font-size:1.5rem;font-weight:400;color:var(--clay);transition:transform .3s var(--ease);line-height:1}
+.faq-list details[open] summary::after{transform:rotate(45deg)}
+.faq-list details p{padding:0 1.3rem 1.2rem;color:var(--muted)}
+@media (max-width:900px){.faq-wrap{grid-template-columns:1fr}.lic-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.lic-grid{grid-template-columns:1fr}}
 
-    /* ── Grid overlay ── */
-    .grid-overlay {
-      position: fixed; inset: 0; z-index: 1;
-      background-image:
-        linear-gradient(rgba(99, 102, 241, .08) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(99, 102, 241, .08) 1px, transparent 1px);
-      background-size: 48px 48px;
-      pointer-events: none;
-    }
-
-    /* ── Particle canvas ── */
-    canvas {
-      position: fixed; inset: 0;
-      z-index: 2;
-      pointer-events: none;
-    }
-
-    /* ── Scene ── */
-    .scene {
-      perspective: 1000px;
-      z-index: 10;
-      position: relative;
-    }
-
-    /* ── Card ── */
-    .card {
-      width: 460px;
-      height: 270px;
-      border-radius: 24px;
-      position: relative;
-      transform-style: preserve-3d;
-      transition: transform .08s linear;
-      cursor: pointer;
-    }
-
-    /* Glass face */
-    .card-inner {
-      position: absolute; inset: 0;
-      border-radius: 24px;
-      background: linear-gradient(
-        135deg,
-        rgba(255, 255, 255, .18) 0%,
-        rgba(255, 255, 255, .06) 60%,
-        rgba(120, 80, 255, .10) 100%
-      );
-      backdrop-filter: blur(24px) saturate(180%);
-      -webkit-backdrop-filter: blur(24px) saturate(180%);
-      border: 1px solid rgba(255, 255, 255, .22);
-      box-shadow:
-        0 8px 32px rgba(0, 0, 0, .45),
-        0 0 0 .5px rgba(255, 255, 255, .12) inset,
-        0 1px 0 rgba(255, 255, 255, .35) inset;
-      overflow: hidden;
-      padding: 28px 32px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    /* Shine sweep */
-    .card-inner::before {
-      content: '';
-      position: absolute;
-      top: -60%; left: -60%;
-      width: 60%; height: 160%;
-      background: linear-gradient(105deg, transparent 40%, rgba(255, 255, 255, .15) 50%, transparent 60%);
-      transform: skewX(-15deg);
-      animation: shine 6s ease-in-out infinite;
-      pointer-events: none;
-    }
-
-    @keyframes shine {
-      0%   { left: -60%; opacity: 0; }
-      10%  { opacity: 1; }
-      40%  { left: 130%; opacity: 0; }
-      100% { left: 130%; opacity: 0; }
-    }
-
-    /* Holographic edge glow */
-    .card-inner::after {
-      content: '';
-      position: absolute; inset: -1px;
-      border-radius: 24px;
-      background: conic-gradient(
-        from var(--angle, 0deg),
-        var(--primary-color), var(--secondary-color), #a855f7, #4f46e5, var(--primary-color)
-      );
-      z-index: -1; opacity: 0;
-      transition: opacity .4s;
-      animation: spin 4s linear infinite;
-    }
-
-    .card:hover .card-inner::after { opacity: 1; }
-
-    @keyframes spin { to { --angle: 360deg; } }
-
-    @property --angle {
-      syntax: '<angle>';
-      initial-value: 0deg;
-      inherits: false;
-    }
-
-    /* ── Card top ── */
-    .card-top {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-    }
-
-    .logo-mark {
-      width: 46px; height: 46px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-      display: flex align-items center justify-content center;
-      font-family: 'Orbitron', sans-serif;
-      font-weight: 900; font-size: 18px;
-      color: #fff; letter-spacing: -1px;
-      box-shadow: 0 0 18px rgba(124, 58, 237, .4), 0 0 6px rgba(6, 182, 212, .3);
-      flex-shrink: 0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .card-tag {
-      font-family: 'Orbitron', sans-serif;
-      font-size: 9px; font-weight: 400;
-      letter-spacing: 3px;
-      color: rgba(165, 214, 255, .6);
-      text-transform: uppercase;
-      text-align: right; line-height: 1.6;
-    }
-
-    .card-tag span { display: block; color: #7dd3fc; }
-
-    /* ── Name block ── */
-    .name-block { margin-top: 4px; }
-
-    .name {
-      font-family: 'Orbitron', sans-serif;
-      font-size: 24px; font-weight: 700;
-      color: #fff; letter-spacing: .5px;
-      text-shadow: 0 0 20px rgba(124, 58, 237, .5);
-    }
-
-    .title {
-      font-size: 11px; font-weight: 400;
-      color: rgba(200, 220, 255, .65);
-      letter-spacing: 1.5px;
-      text-transform: uppercase; margin-top: 4px;
-    }
-
-    /* ── Divider ── */
-    .divider {
-      height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(120, 180, 255, .3), transparent);
-      margin: 0 -34px;
-    }
-
-    /* ── Bottom Section ── */
-    .card-bottom {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-    }
-
-    /* ── Contact block ── */
-    .contact-column { display: flex; flex-direction: column; gap: 6px; }
-
-    .contact-item {
-      display: flex; align-items: center;
-      gap: 9px; font-size: 11px;
-      color: rgba(200, 230, 255, .85);
-      letter-spacing: .4px;
-    }
-
-    .contact-item a {
-      color: inherit; text-decoration: none;
-      transition: color .2s;
-    }
-
-    .contact-item a:hover { color: #7dd3fc; }
-
-    .contact-item .icon {
-      width: 18px; height: 18px;
-      border-radius: 5px;
-      background: rgba(124, 58, 237, .15);
-      border: 1px solid rgba(124, 58, 237, .3);
-      display: flex; align-items: center; justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .contact-item .icon svg { width: 10px; height: 10px; fill: #a78bfa; }
-
-    /* ── Right side of bottom ── */
-    .card-bottom-right {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-end;
-      gap: 10px;
-    }
-
-    /* ── NFC chip ── */
-    .nfc-chip {
-      width: 38px; height: 28px;
-      border-radius: 6px;
-      border: 1.5px solid rgba(255, 255, 255, .2);
-      background: linear-gradient(135deg, rgba(255, 255, 255, .12), rgba(255, 255, 255, .04));
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      grid-template-rows: 1fr 1fr;
-      gap: 3px; padding: 4px;
-      box-shadow: 0 0 10px rgba(6, 182, 212, .2);
-    }
-
-    .nfc-cell { border-radius: 2px; background: rgba(6, 182, 212, .35); }
-
-    /* ── Custom Voice/Chat Button ── */
-    .voice-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      padding: 7px 14px 7px 10px;
-      border-radius: 999px;
-      border: 1px solid rgba(255, 255, 255, .25);
-      font-family: 'Orbitron', sans-serif;
-      font-size: 9px;
-      font-weight: 700;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      color: #fff;
-      background: linear-gradient(
-        135deg,
-        rgba(124, 58, 237, .45) 0%,
-        rgba(6, 182, 212, .30) 100%
-      );
-      box-shadow:
-        0 0 14px rgba(124, 58, 237, .5),
-        0 0 28px rgba(6, 182, 212, .2),
-        0 2px 8px rgba(0, 0, 0, .35);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-      cursor: pointer;
-      position: relative;
-      overflow: hidden;
-      z-index: 2;
-      white-space: nowrap;
-      transition: box-shadow .25s ease, border-color .25s ease, transform .15s ease;
-    }
-
-    .voice-btn::before {
-      content: '';
-      position: absolute; inset: 0;
-      background: linear-gradient(
-        105deg,
-        transparent 30%,
-        rgba(255, 255, 255, .18) 50%,
-        transparent 70%
-      );
-      transform: translateX(-100%) skewX(-15deg);
-      transition: transform .5s ease;
-      pointer-events: none;
-    }
-
-    .voice-btn:hover::before  { transform: translateX(200%) skewX(-15deg); }
-
-    .voice-btn:hover {
-      box-shadow:
-        0 0 22px rgba(124, 58, 237, .75),
-        0 0 42px rgba(6, 182, 212, .35),
-        0 4px 14px rgba(0, 0, 0, .45);
-      border-color: rgba(255, 255, 255, .45);
-      transform: translateY(-1px) scale(1.03);
-    }
-
-    .voice-btn:active { transform: translateY(0) scale(.98); }
-
-    .voice-btn-icon {
-      width: 22px; height: 22px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, .15);
-      border: 1px solid rgba(255, 255, 255, .3);
-      display: flex; align-items: center; justify-content: center;
-      flex-shrink: 0;
-      box-shadow: 0 0 8px rgba(124, 58, 237, .6);
-    }
-
-    .voice-btn-icon svg { width: 11px; height: 11px; fill: #fff; }
-
-    .voice-btn-dot {
-      width: 6px; height: 6px;
-      border-radius: 50%;
-      background: #4ade80;
-      box-shadow: 0 0 6px #4ade80, 0 0 12px #4ade80;
-      animation: pulse-dot 1.6s ease-in-out infinite;
-      flex-shrink: 0;
-    }
-
-    @keyframes pulse-dot {
-      0%, 100% { transform: scale(1);   opacity: 1; }
-      50%       { transform: scale(1.5); opacity: .6; }
-    }
-
-    .n8n-chat-widget {
-      font-family: 'Inter', sans-serif !important;
-    }
-
-    /* ── Responsive ── */
-    @media (max-width: 480px) {
-      .card { width: 340px; height: auto; min-height: 260px; }
-      .name  { font-size: 18px; }
-      .card-inner { padding: 20px 22px; }
-    }
-  </style>
+/* ============ RESPONSIVE ============ */
+@media (max-width:1024px){
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
+  section{padding:76px 0}
+  .nav-toggle{display:block}
+  .nav-links{position:fixed;top:0;right:0;height:100vh;width:min(320px,85vw);background:var(--cream);flex-direction:column;align-items:stretch;padding:90px 1.5rem 2rem;gap:.4rem;box-shadow:-10px 0 40px rgba(0,0,0,.12);transform:translateX(100%);transition:transform .4s var(--ease)}
+  .nav-links.open{transform:none}
+  .nav-links a{padding:.85rem 1rem}
+  .nav-cta{margin:1rem 0 0}
+  .nav-cta .btn{width:100%;justify-content:center}
+  .hero-grid,.about-grid,.area-wrap,.contact-grid{grid-template-columns:1fr}
+  .hero-card{max-width:520px}
+  .diff-grid{grid-template-columns:1fr}
+  .gallery-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:170px}
+  .photo-frame{max-width:360px}
+}
+@media (max-width:560px){
+  .form-row{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr;gap:.8rem}
+  .stat{padding:1.3rem .8rem}
+  .gallery-grid{grid-template-columns:1fr}
+  .g-item.wide{grid-column:span 1}
+  .g-item.tall{grid-row:span 1}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stamp{width:86px;height:86px;right:-6px}
+  .hero-stamp b{font-size:1.25rem}
+  .form-card,.contact-info{padding:1.8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
 </head>
 <body>
 
-<div class="bg">
-  <div class="bg-orb"></div>
-  <div class="bg-orb"></div>
-  <div class="bg-orb"></div>
-</div>
-<div class="grid-overlay"></div>
-<canvas id="particles"></canvas>
+<!-- ============ NAVIGATION ============ -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#home" class="logo" aria-label="EXR home">
+      <div class="logo-mark"><i class="fa-solid fa-biohazard"></i></div>
+      <div class="logo-text"><strong>EXR</strong><span>Efficient Environmental Services</span></div>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">Our Story</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why">Why EXR</a></li>
+      <li><a href="#area">Service Area</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li class="nav-cta"><a href="#contact" class="btn btn-primary" style="color:#fff">Get a Quote</a></li>
+    </ul>
+  </div>
+</header>
 
-<div class="color-panel">
-  <label>Primary:   <input type="color" id="primaryPicker"   value="#7c3aed"></label>
-  <label>Secondary: <input type="color" id="secondaryPicker" value="#06b6d4"></label>
-</div>
+<main>
+<!-- ============ 1. HERO ============ -->
+<section class="hero" id="home">
+  <div class="blob b1" data-speed="0.15"></div>
+  <div class="blob b2" data-speed="-0.1"></div>
+  <div class="blob b3" data-speed="0.25"></div>
+  <i class="fa-solid fa-biohazard hero-bio" aria-hidden="true"></i>
 
-<div class="scene">
-  <div class="card" id="card">
-    <div class="card-inner">
-
-      <div class="card-top">
-        <div class="logo-mark">EXR</div>
-        <div class="card-tag">
-          Est. 2010
-          <span>ENVIRONMENTAL SERVICES</span>
-          ID #0081
-        </div>
+  <div class="container hero-grid">
+    <div>
+      <div class="badge" data-aos="fade-down"><i class="fa-solid fa-house-chimney-user"></i> Family-owned &amp; operated since 1967</div>
+      <h1 data-aos="fade-up" data-aos-delay="100">Waste handled right.<br><em>People treated like family.</em></h1>
+      <div class="typewriter" data-aos="fade-up" data-aos-delay="200" aria-live="polite"><span id="typed"></span><span class="cursor"></span></div>
+      <p class="lead" data-aos="fade-up" data-aos-delay="300">EXR is a Southern California medical and hazardous waste transporter. We pick up, we keep you compliant, and you always talk to a real person who knows your name.</p>
+      <div class="hero-actions" data-aos="fade-up" data-aos-delay="400">
+        <a href="#contact" class="btn btn-primary"><i class="fa-solid fa-file-signature"></i> Get a Quote</a>
+        <a href="#services" class="btn btn-ghost">Explore Services</a>
       </div>
-
-      <div class="name-block">
-        <div class="name">Chelsea Barrios-Sjoblom</div>
-        <div class="title">Compliance Manager</div>
+      <div class="hero-phone" data-aos="fade-up" data-aos-delay="500">
+        <i class="fa-solid fa-phone" style="color:var(--clay)"></i> Prefer to talk? <a href="tel:+18188828897">(818) 882-8897</a>
       </div>
+    </div>
 
-      <div class="divider"></div>
-
-      <div class="card-bottom">
-
-        <div class="contact-column">
-          <div class="contact-item">
-            <div class="icon">
-              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
-              </svg>
-            </div>
-            <a href="mailto:cbarrios@exrmedwaste.com">cbarrios@exrmedwaste.com</a>
-          </div>
-
-          <div class="contact-item">
-            <div class="icon">
-              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.94-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41C17.93 5.77 20 8.65 20 12c0 2.08-.81 3.98-2.1 5.39z"/>
-              </svg>
-            </div>
-            <a href="https://exrmedwaste.com" target="_blank">exrmedwaste.com</a>
-          </div>
-
-          <div class="contact-item">
-            <div class="icon">
-              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
-              </svg>
-            </div>
-            <a href="tel:8188828897,100">818-882-8897 x100</a>
-          </div>
-        </div>
-
-        <div class="card-bottom-right">
-
-          <div class="nfc-chip">
-            <div class="nfc-cell"></div>
-            <div class="nfc-cell"></div>
-            <div class="nfc-cell"></div>
-            <div class="nfc-cell"></div>
-          </div>
-
-          <button class="voice-btn" id="voiceBtn" type="button">
-            <span class="voice-btn-icon">
-              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                <path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 9h12v2H6V9zm8 5H6v-2h8v2zm4-6H6V6h12v2z"/>
-              </svg>
-            </span>
-            Talk to AI
-            <span class="voice-btn-dot"></span>
-          </button>
-
-        </div>
-      </div>
-
+    <div class="hero-card" data-aos="fade-left" data-aos-delay="300">
+      <div class="hero-stamp"><div><i class="fa-solid fa-biohazard" style="font-size:1rem;display:block;margin-bottom:2px"></i><span>SINCE</span><b>1967</b></div></div>
+      <h3>What you can count on</h3>
+      <ul>
+        <li><i class="fa-solid fa-biohazard"></i><div><strong>Reliable pickups</strong><span>Medical &amp; hazardous waste, on schedule</span></div></li>
+        <li><i class="fa-solid fa-clipboard-check"></i><div><strong>Compliance support</strong><span>We help you stay on the right side of the regulations</span></div></li>
+        <li><i class="fa-solid fa-handshake-angle"></i><div><strong>Real relationships</strong><span>You're a neighbor, not an account number</span></div></li>
+      </ul>
     </div>
   </div>
+  <a href="#about" class="scroll-cue" aria-label="Scroll to our story"><i class="fa-solid fa-chevron-down"></i></a>
+</section>
+
+<!-- ============ 2. ABOUT ============ -->
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="photo-frame" data-aos="zoom-in">
+      <div class="ring"></div>
+      <div class="shape">
+        <!-- REPLACE: swap this placeholder for a family/team photo, e.g. <img src="team.jpg" alt="The EXR family" style="width:100%;height:100%;object-fit:cover"> -->
+        <div class="ph"><i class="fa-solid fa-people-group"></i><strong>The EXR Family</strong><small>Team photo goes here</small></div>
+      </div>
+      <div class="since"><i class="fa-solid fa-seedling"></i><div><strong>3 Generations</strong><span>of family ownership</span></div></div>
+    </div>
+
+    <div class="about-copy" data-aos="fade-left">
+      <span class="eyebrow">Our Story</span>
+      <h2 class="section-title">Started by our grandfather. Still run like a family.</h2>
+      <p class="big">In 1967, Robert Poffenbarger started this business servicing x-ray hand tanks and picking up waste photographic chemicals. Nearly six decades later, his family is still at the wheel.</p>
+      <ul class="timeline">
+        <li><b>1967</b><span>Founded by Robert Poffenbarger, servicing x-ray hand tanks and waste photo chemicals.</span></li>
+        <li><b>Growth</b><span>Expanded into x-ray processors and x-ray machines.</span></li>
+        <li><b>1995</b><span>Added medical and hazardous waste pickup for our clients.</span></li>
+        <li><b>Today</b><span>As medicine went digital, we evolved into an established medical &amp; hazardous waste transporter serving seven Southern California counties.</span></li>
+      </ul>
+      <p>Our industry changed around us more than once, and we adapted every time. What never changed is how we treat people. Our employees are family. When one of us is hurting, everyone steps up to cover, and everyone genuinely checks in. We bring that same care to every customer we serve.</p>
+      <div class="mission">
+        <p>"We want to keep growing without ever losing what makes us who we are: a family business that shows up for its people and its customers."</p>
+        <small>Dana, Tim &amp; Chelsea, Owners</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. SERVICES ============ -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="center" data-aos="fade-up">
+      <span class="eyebrow">What We Do</span>
+      <h2 class="section-title">Services built around keeping you safe &amp; compliant</h2>
+      <p class="section-lead">From routine pickups to the calls nobody wants to make, we handle it carefully, legally, and with a human touch.</p>
+    </div>
+    <div class="services-grid">
+      <article class="service-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="service-icon"><i class="fa-solid fa-biohazard"></i></div>
+        <h3>Medical Waste Disposal</h3>
+        <p>Scheduled pickup and proper disposal of regulated medical waste for healthcare facilities of every size.</p>
+        <ul><li><i class="fa-solid fa-circle"></i>Sharps &amp; red bag waste</li><li><i class="fa-solid fa-circle"></i>Taken to a permitted treatment facility</li><li><i class="fa-solid fa-circle"></i>Tracking documents with every invoice</li></ul>
+        <a href="#contact" class="more" data-service="Medical Waste Disposal">Request service <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+      <article class="service-card" data-aos="fade-up" data-aos-delay="50">
+        <div class="service-icon"><i class="fa-solid fa-pills"></i></div>
+        <h3>Expired Pharmaceuticals</h3>
+        <p>Expired medications removed from your facility and incinerated as required, handled separately from sharps and red bags.</p>
+        <ul><li><i class="fa-solid fa-circle"></i>Pickup from your office</li><li><i class="fa-solid fa-circle"></i>Kept separate, as required</li><li><i class="fa-solid fa-circle"></i>Proper incineration</li></ul>
+        <a href="#contact" class="more" data-service="Expired Pharmaceuticals">Request service <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+      <article class="service-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="service-icon"><i class="fa-solid fa-truck-moving"></i></div>
+        <h3>Hazardous Waste Disposal</h3>
+        <p>A turnkey program for industrial, hazardous, and non-hazardous waste, including help with DOT, EPA, and California DTSC requirements.</p>
+        <ul><li><i class="fa-solid fa-circle"></i>Flammable, corrosive, toxic &amp; paint-related</li><li><i class="fa-solid fa-circle"></i>RCRA &amp; non-RCRA waste</li><li><i class="fa-solid fa-circle"></i>Paperwork, packaging, labeling &amp; transport</li></ul>
+        <a href="#contact" class="more" data-service="Hazardous Waste Disposal">Request service <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+      <article class="service-card" data-aos="fade-up" data-aos-delay="150">
+        <div class="service-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+        <h3>OSHA Training</h3>
+        <p>On-site training from certified trainers, plus a customized OSHA Compliance Program built for your office.</p>
+        <ul><li><i class="fa-solid fa-circle"></i>Held at your facility</li><li><i class="fa-solid fa-circle"></i>Custom compliance program</li><li><i class="fa-solid fa-circle"></i>Flat per-session rate, no monthly fees</li></ul>
+        <a href="#contact" class="more" data-service="OSHA Training">Request service <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+      <article class="service-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="service-icon"><i class="fa-solid fa-clipboard-check"></i></div>
+        <h3>Compliance Support</h3>
+        <p>We know the regulations, and we help every client stay compliant. No guesswork, no surprises at inspection time.</p>
+        <ul><li><i class="fa-solid fa-circle"></i>Regulatory guidance</li><li><i class="fa-solid fa-circle"></i>Recordkeeping help</li><li><i class="fa-solid fa-circle"></i>Answers from people who know</li></ul>
+        <a href="#contact" class="more" data-service="Compliance Support">Request service <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+      <article class="service-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="service-icon"><i class="fa-solid fa-file-shield"></i></div>
+        <h3>Document Destruction</h3>
+        <p>Secure destruction of sensitive records so patient and business information stays protected.</p>
+        <ul><li><i class="fa-solid fa-circle"></i>Confidential records</li><li><i class="fa-solid fa-circle"></i>Secure handling</li><li><i class="fa-solid fa-circle"></i>One-time or recurring</li></ul>
+        <a href="#contact" class="more" data-service="Document Destruction">Request service <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+      <article class="service-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="service-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+        <h3>Trauma Scene &amp; Remediation</h3>
+        <p>Trained trauma scene practitioners who handle difficult situations with professionalism, discretion, and compassion.</p>
+        <ul><li><i class="fa-solid fa-circle"></i>Trauma scene cleanup</li><li><i class="fa-solid fa-circle"></i>Biohazard remediation</li><li><i class="fa-solid fa-circle"></i>Discreet, respectful service</li></ul>
+        <a href="#contact" class="more" data-service="Trauma Scene & Remediation">Request service <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+    </div>
+    <div class="industries" data-aos="fade-up">
+      <h3>Who we serve</h3>
+      <div class="ind-list">
+        <span><i class="fa-solid fa-user-doctor"></i>Medical offices</span>
+        <span><i class="fa-solid fa-tooth"></i>Dentists</span>
+        <span><i class="fa-solid fa-flask"></i>Laboratories</span>
+        <span><i class="fa-solid fa-house-medical"></i>Nursing homes</span>
+        <span><i class="fa-solid fa-paw"></i>Veterinary clinics</span>
+        <span><i class="fa-solid fa-dove"></i>Funeral homes</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. WHY US ============ -->
+<section class="why" id="why">
+  <div class="why-pattern"></div>
+  <i class="fa-solid fa-biohazard why-bio" aria-hidden="true"></i>
+  <div class="container" style="position:relative">
+    <div class="center" data-aos="fade-up">
+      <span class="eyebrow">Why EXR</span>
+      <h2 class="section-title">Decades of know-how. A family's worth of care.</h2>
+      <p class="section-lead">Big enough to serve seven counties. Small enough that we still pick up the phone ourselves.</p>
+    </div>
+    <div class="stats">
+      <div class="stat" data-aos="fade-up" data-aos-delay="0"><div class="num"><span class="counter" id="yearsCounter" data-target="59">0</span></div><div class="label">Years in business</div></div>
+      <div class="stat" data-aos="fade-up" data-aos-delay="100"><div class="num"><span class="counter" data-target="3">0</span></div><div class="label">Generations of family</div></div>
+      <div class="stat" data-aos="fade-up" data-aos-delay="200"><div class="num"><span class="counter" data-target="7">0</span></div><div class="label">SoCal counties served</div></div>
+      <div class="stat" data-aos="fade-up" data-aos-delay="300"><div class="num"><span class="counter" data-target="10000">0</span><span class="suffix">+</span></div><div class="label">Customers served</div></div>
+    </div>
+    <div class="diff-grid">
+      <div class="diff" data-aos="fade-up" data-aos-delay="0">
+        <div class="d-icon"><i class="fa-solid fa-heart"></i></div>
+        <h3>A real person, every time</h3>
+        <p>Three generations in, we're still family-run. You get a dedicated contact, a person (not a phone menu) when you call, and the same driver on your account.</p>
+      </div>
+      <div class="diff" data-aos="fade-up" data-aos-delay="150">
+        <div class="d-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+        <h3>We know the regulations</h3>
+        <p>Compliance isn't an add-on for us. We help every client understand and meet the requirements that apply to them.</p>
+      </div>
+      <div class="diff" data-aos="fade-up" data-aos-delay="300">
+        <div class="d-icon"><i class="fa-solid fa-receipt"></i></div>
+        <h3>No surprise fees</h3>
+        <p>One flat rate per container. No fuel or energy surcharges, no long-term contract, and you can cancel with 30 days' notice.</p>
+      </div>
+    </div>
+    <div class="licenses" data-aos="fade-up">
+      <h3><i class="fa-solid fa-shield-halved"></i> Licensed, permitted &amp; registered</h3>
+      <div class="lic-grid">
+        <div><small>US EPA ID</small><strong>CAD982431785</strong></div>
+        <div><small>Hazardous Materials Transportation License</small><strong>#222818</strong></div>
+        <div><small>Medical Waste Transfer Station Permit</small><strong>#TS-3</strong></div>
+        <div><small>Medical Waste Transporter Registration</small><strong>#2877</strong></div>
+        <div><small>California Highway Patrol Carrier</small><strong>CA 80556</strong></div>
+        <div><small>City of Los Angeles Business License</small><strong>#770977-25</strong></div>
+      </div>
+      <p>Permit numbers and insurance limits are included with every quote. References are available on request.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICE AREA ============ -->
+<section class="area" id="area">
+  <div class="container area-wrap">
+    <div data-aos="fade-right">
+      <span class="eyebrow">Service Area</span>
+      <h2 class="section-title">Proudly serving Southern California</h2>
+      <p class="section-lead">Based in Chatsworth, our trucks cover seven counties across the region.</p>
+      <div class="counties">
+        <span class="county"><i class="fa-solid fa-location-dot"></i>Los Angeles</span>
+        <span class="county"><i class="fa-solid fa-location-dot"></i>Ventura</span>
+        <span class="county"><i class="fa-solid fa-location-dot"></i>Santa Barbara</span>
+        <span class="county"><i class="fa-solid fa-location-dot"></i>Orange</span>
+        <span class="county"><i class="fa-solid fa-location-dot"></i>Riverside</span>
+        <span class="county"><i class="fa-solid fa-location-dot"></i>San Bernardino</span>
+        <span class="county"><i class="fa-solid fa-location-dot"></i>San Diego</span>
+      </div>
+    </div>
+    <div class="map-card" data-aos="fade-left">
+      <iframe title="Map showing EXR at 9650 Topanga Canyon Place, Chatsworth, CA" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=9650+Topanga+Canyon+Place,+Chatsworth,+CA+91311&z=9&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. TESTIMONIALS ============ -->
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <div class="center" data-aos="fade-up">
+      <span class="eyebrow">Kind Words</span>
+      <h2 class="section-title">What our customers say</h2>
+    </div>
+    <!-- Testimonials from current EXR customers. To use a longer version of a quote, edit the text inside <blockquote>. -->
+    <div class="swiper" data-aos="fade-up">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide t-card">
+          <div class="quote-mark">"</div>
+          <div class="stars">★★★★★</div>
+          <blockquote>"A real person answers your phone when I call and you are all so friendly and professional."</blockquote>
+          <div class="t-person"><div class="t-avatar">A</div><div><strong>Andrea H.</strong><span>Office Manager, Medical Group, Santa Monica</span></div></div>
+        </div>
+        <div class="swiper-slide t-card">
+          <div class="quote-mark">"</div>
+          <div class="stars">★★★★★</div>
+          <blockquote>"He is excellent, on time all the time."</blockquote>
+          <div class="t-person"><div class="t-avatar">M</div><div><strong>Maria R.</strong><span>Office Manager, Cosmetic Surgery, Beverly Hills</span></div></div>
+        </div>
+        <div class="swiper-slide t-card">
+          <div class="quote-mark">"</div>
+          <div class="stars">★★★★★</div>
+          <blockquote>"We are now saving a lot of money on the bio waste and the OSHA training."</blockquote>
+          <div class="t-person"><div class="t-avatar">C</div><div><strong>Carlos G.</strong><span>Office Manager, Urgent Care, San Diego</span></div></div>
+        </div>
+        <div class="swiper-slide t-card">
+          <div class="quote-mark">"</div>
+          <div class="stars">★★★★★</div>
+          <blockquote>"Thank you for providing excellent service and dependable fees."</blockquote>
+          <div class="t-person"><div class="t-avatar">C</div><div><strong>Chris C.</strong><span>Office Manager, Family Practice, Huntington Beach</span></div></div>
+        </div>
+        <div class="swiper-slide t-card">
+          <div class="quote-mark">"</div>
+          <div class="stars">★★★★★</div>
+          <blockquote>"Your driver is great. He always has a smile."</blockquote>
+          <div class="t-person"><div class="t-avatar">D</div><div><strong>Deborah M.</strong><span>Physician, Internal Medicine, Los Angeles</span></div></div>
+        </div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. GALLERY ============ -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="center" data-aos="fade-up">
+      <span class="eyebrow">Behind the Scenes</span>
+      <h2 class="section-title">The people &amp; trucks behind the service</h2>
+      <p class="section-lead">Click any tile to view it larger.</p>
+    </div>
+    <!-- REPLACE: to use real photos, add <img src="your-photo.jpg" alt="..."> inside any .g-item (above the .g-cap). -->
+    <div class="gallery-grid">
+      <button class="g-item g1 wide tall" data-aos="zoom-in" data-title="Our Fleet" data-desc="Our trucks on the road across seven Southern California counties." data-icon="fa-truck"><div class="g-fill"><i class="fa-solid fa-truck"></i></div><div class="g-cap">Our Fleet</div></button>
+      <button class="g-item g2" data-aos="zoom-in" data-aos-delay="100" data-title="Our Team" data-desc="The people who treat every customer like a neighbor." data-icon="fa-people-group"><div class="g-fill"><i class="fa-solid fa-people-group"></i></div><div class="g-cap">Our Team</div></button>
+      <button class="g-item g3" data-aos="zoom-in" data-aos-delay="150" data-title="Since 1967" data-desc="Where it started: x-ray hand tanks and photographic chemicals." data-icon="fa-camera-retro"><div class="g-fill"><i class="fa-solid fa-camera-retro"></i></div><div class="g-cap">Since 1967</div></button>
+      <button class="g-item g4 wide" data-aos="zoom-in" data-aos-delay="200" data-title="Training &amp; Safety" data-desc="Ongoing training keeps our team sharp, safe, and compliant." data-icon="fa-helmet-safety"><div class="g-fill"><i class="fa-solid fa-helmet-safety"></i></div><div class="g-cap">Training &amp; Safety</div></button>
+      <button class="g-item g5" data-aos="zoom-in" data-aos-delay="250" data-title="Compliance Paperwork" data-desc="Manifests and records, handled correctly." data-icon="fa-file-lines"><div class="g-fill"><i class="fa-solid fa-file-lines"></i></div><div class="g-cap">Paperwork, Done Right</div></button>
+      <button class="g-item g6" data-aos="zoom-in" data-aos-delay="300" data-title="Chatsworth, CA" data-desc="Home base for our Southern California routes." data-icon="fa-location-dot"><div class="g-fill"><i class="fa-solid fa-location-dot"></i></div><div class="g-cap">Home Base: Chatsworth</div></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq" id="faq">
+  <div class="container faq-wrap">
+    <div data-aos="fade-right">
+      <span class="eyebrow">Straight Answers</span>
+      <h2 class="section-title">Frequently asked questions</h2>
+      <p class="section-lead">No fine print. If your question isn't here, call us at <a href="tel:+18188828897" style="color:var(--clay);font-weight:700;text-decoration:none">(818) 882-8897</a>.</p>
+    </div>
+    <div class="faq-list" data-aos="fade-left">
+      <details><summary>Do I have to sign a long-term agreement?</summary><p>No. You can cancel anytime with 30 days' notice, and there's no cancellation fee.</p></details>
+      <details><summary>How do you price your service?</summary><p>One flat rate per collection container of medical waste removed. That covers collection, transportation, treatment, a replacement container, a red bag, waste tracking, and proof of treatment.</p></details>
+      <details><summary>Will there be other charges on my invoice?</summary><p>No. There are no fuel or energy surcharges and no hidden fees.</p></details>
+      <details><summary>What size containers do you use?</summary><p>We have a 20-gallon barrel, a 44-gallon barrel, and a 96-gallon cart on wheels. The container is included in the flat rate up to 40 pounds. Each pound over 40 has a small additional fee.</p></details>
+      <details><summary>What goes in the collection container?</summary><p>Filled sharps containers and red bags can go in together. Expired pharmaceuticals must be kept separate, and we handle them as their own service.</p></details>
+      <details><summary>Can you provide permits and insurance?</summary><p>Yes. Permit numbers and insurance limits come with every quote, and references are available on request.</p></details>
+      <details><summary>How do I start service?</summary><p>Call or send us a quote request. We'll talk through your needs and propose a cost-effective plan. After you approve the service agreement, we can start right away.</p></details>
+      <details><summary>Do you accept credit cards?</summary><p>Yes. We accept Visa, Mastercard, Discover, and American Express.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="center" data-aos="fade-up">
+      <span class="eyebrow">Get in Touch</span>
+      <h2 class="section-title">Let's talk about what you need</h2>
+      <p class="section-lead">Tell us a little about your facility and we'll get back to you with a quote. Or just call. A real person will answer.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info" data-aos="fade-right">
+        <h3>Reach the EXR team</h3>
+        <p>Family-owned since 1967 and serving seven Southern California counties.</p>
+        <a class="c-row" href="tel:+18188828897"><i class="fa-solid fa-phone"></i><div><small>Call us</small><strong>(818) 882-8897</strong></div></a>
+        <a class="c-row" href="mailto:nwilson@exrmedwaste.com"><i class="fa-solid fa-envelope"></i><div><small>Email us</small><strong>nwilson@exrmedwaste.com</strong></div></a>
+        <div class="c-row"><i class="fa-solid fa-fax"></i><div><small>Fax</small><strong>(818) 882-5525</strong></div></div>
+        <a class="c-row" href="https://www.google.com/maps/search/?api=1&query=9650+Topanga+Canyon+Place+Chatsworth+CA+91311" target="_blank" rel="noopener"><i class="fa-solid fa-location-dot"></i><div><small>Visit us</small><strong>9650 Topanga Canyon Place<br>Chatsworth, CA 91311</strong></div></a>
+      </div>
+
+      <div class="form-card" data-aos="fade-left">
+        <!-- This form opens the visitor's email app with everything pre-filled. No server needed.
+             To switch to Formspree later: set action="https://formspree.io/f/YOUR_ID" method="POST" and remove the JS handler (id="quoteForm"). -->
+        <form id="quoteForm" novalidate>
+          <div class="form-row">
+            <div class="field"><label for="name">Your name *</label><input id="name" name="name" required autocomplete="name"></div>
+            <div class="field"><label for="company">Practice / company</label><input id="company" name="company" autocomplete="organization"></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+            <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="service">Service needed</label>
+              <select id="service" name="service">
+                <option>Medical Waste Disposal</option>
+                <option>Expired Pharmaceuticals</option>
+                <option>Hazardous Waste Disposal</option>
+                <option>OSHA Training</option>
+                <option>Compliance Support</option>
+                <option>Document Destruction</option>
+                <option>Trauma Scene &amp; Remediation</option>
+                <option>Not sure, let's talk</option>
+              </select>
+            </div>
+            <div class="field"><label for="county">County</label>
+              <select id="county" name="county">
+                <option>Los Angeles</option><option>Ventura</option><option>Santa Barbara</option><option>Orange</option><option>Riverside</option><option>San Bernardino</option><option>San Diego</option>
+              </select>
+            </div>
+          </div>
+          <div class="field"><label for="message">How can we help?</label><textarea id="message" name="message" placeholder="Tell us about your facility, waste types, and how often you need pickup."></textarea></div>
+          <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Request a Quote</button>
+          <p class="form-note">Submitting opens your email app with your request filled in. Just hit send.</p>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ 8. FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="#home" class="logo"><div class="logo-mark"><i class="fa-solid fa-biohazard"></i></div><div class="logo-text"><strong>EXR</strong><span>Efficient Environmental Services</span></div></a>
+        <p class="footer-about">A family-owned medical and hazardous waste transporter serving Southern California since 1967.</p>
+        <p class="footer-about" style="font-size:.82rem;opacity:.75">US EPA ID CAD982431785 · Medical Waste Transporter Reg. #2877 · CHP Carrier CA 80556</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul><li><a href="#about">Our Story</a></li><li><a href="#services">Services</a></li><li><a href="#why">Why EXR</a></li><li><a href="#area">Service Area</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Get a Quote</a></li></ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul><li><a href="#services">Medical Waste</a></li><li><a href="#services">Expired Pharmaceuticals</a></li><li><a href="#services">Hazardous Waste</a></li><li><a href="#services">OSHA Training</a></li><li><a href="#services">Compliance Support</a></li><li><a href="#services">Document Destruction</a></li><li><a href="#services">Trauma Scene</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul><li><a href="tel:+18188828897"><i class="fa-solid fa-phone"></i>&nbsp; (818) 882-8897</a></li><li><a href="mailto:nwilson@exrmedwaste.com"><i class="fa-solid fa-envelope"></i>&nbsp; Email us</a></li><li><i class="fa-solid fa-fax"></i>&nbsp; Fax (818) 882-5525</li><li><i class="fa-solid fa-location-dot"></i>&nbsp; 9650 Topanga Canyon Place<br>&nbsp; &nbsp; &nbsp;Chatsworth, CA 91311</li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> EXR, Efficient Environmental Services. All rights reserved.</span>
+      <span>Family-owned since 1967 <i class="fa-solid fa-heart" style="color:#FF5A66"></i></span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery viewer">
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+  <div class="lb-content">
+    <div class="lb-visual" id="lbVisual"></div>
+    <div class="lb-text"><h3 id="lbTitle"></h3><p id="lbDesc"></p></div>
+  </div>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
 </div>
 
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 <script>
-  /* ── Interactive Color Syncer ── */
-  document.getElementById('primaryPicker').addEventListener('input', e => {
-    document.documentElement.style.setProperty('--primary-color', e.target.value);
-    document.documentElement.style.setProperty('--n8n-chat-primary-color', e.target.value);
-  });
-  document.getElementById('secondaryPicker').addEventListener('input', e =>
-    document.documentElement.style.setProperty('--secondary-color', e.target.value));
+(function(){
+  "use strict";
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  /* ── 3-D Dynamics Tilt Engine ── */
-  const card   = document.getElementById('card');
-  const scene = card.parentElement;
+  /* ---- Dynamic year values (stay correct every year) ---- */
+  var now = new Date().getFullYear();
+  document.getElementById("year").textContent = now;
+  document.getElementById("yearsCounter").setAttribute("data-target", now - 1967);
 
-  scene.addEventListener('mousemove', e => {
-    const r  = scene.getBoundingClientRect();
-    const dx = (e.clientX - (r.left + r.width  / 2)) / (r.width  / 2);
-    const dy = (e.clientY - (r.top  + r.height / 2)) / (r.height / 2);
-    card.style.transform = `rotateX(${-dy * 12}deg) rotateY(${dx * 18}deg) scale(1.04)`;
-  });
+  /* ---- AOS ---- */
+  if (window.AOS) AOS.init({duration:800, once:true, offset:70, easing:"ease-out-cubic", disable: reduceMotion});
 
-  scene.addEventListener('mouseleave', () => {
-    card.style.transition = 'transform .6s cubic-bezier(.23,1,.32,1)';
-    card.style.transform  = 'rotateX(0) rotateY(0) scale(1)';
-    setTimeout(() => card.style.transition = 'transform .08s linear', 620);
-  });
-
-  /* ── Background Particle System ── */
-  const canvas = document.getElementById('particles');
-  const ctx    = canvas.getContext('2d');
-  let W, H, particles = [];
-
-  function resize() {
-    W = canvas.width  = window.innerWidth;
-    H = canvas.height = window.innerHeight;
+  /* ---- Typewriter ---- */
+  var phrases = ["Medical waste, handled with care.","Compliance you can count on.","Three generations. One standard.","Serving Southern California since 1967."];
+  var typedEl = document.getElementById("typed"), pi = 0, ci = 0, deleting = false;
+  function type(){
+    var p = phrases[pi];
+    typedEl.textContent = deleting ? p.slice(0, --ci) : p.slice(0, ++ci);
+    var delay = deleting ? 35 : 65;
+    if (!deleting && ci === p.length){ delay = 2200; deleting = true; }
+    else if (deleting && ci === 0){ deleting = false; pi = (pi + 1) % phrases.length; delay = 400; }
+    setTimeout(type, delay);
   }
-  resize();
-  window.addEventListener('resize', resize);
+  if (reduceMotion) typedEl.textContent = phrases[0]; else type();
 
-  class Particle {
-    constructor() { this.reset(true); }
-    reset(init) {
-      this.x       = Math.random() * W;
-      this.y       = init ? Math.random() * H : H + 10;
-      this.r       = Math.random() * 1.6 + .4;
-      this.vx      = (Math.random() - .5) * .3;
-      this.vy      = -(Math.random() * .5 + .2);
-      this.alpha   = Math.random() * .7 + .3;
-      this.life    = 0;
-      this.maxLife = 180 + Math.random() * 180;
-    }
-    update() {
-      this.x += this.vx; this.y += this.vy; this.life++;
-      if (this.life > this.maxLife || this.y < -10) this.reset(false);
-    }
-    draw() {
-      const fade  = Math.min(this.life / 30, 1) * Math.min((this.maxLife - this.life) / 30, 1);
-      const style = getComputedStyle(document.documentElement);
-      ctx.globalAlpha = this.alpha * fade;
-      ctx.fillStyle   = this.life % 2 === 0
-        ? style.getPropertyValue('--primary-color').trim()
-        : style.getPropertyValue('--secondary-color').trim();
-      ctx.beginPath();
-      ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
-      ctx.fill();
+  /* ---- Drifting leaves (ambient background) ---- */
+  if (false){
+    var leaves = null;
+    for (var i = 0; i < 9; i++){
+      var l = document.createElement("i");
+      l.className = "fa-solid fa-leaf leaf";
+      l.style.left = (Math.random()*100) + "%";
+      l.style.top = "0";
+      l.style.fontSize = (12 + Math.random()*16) + "px";
+      l.style.animationDuration = (14 + Math.random()*14) + "s";
+      l.style.animationDelay = (-Math.random()*20) + "s";
+      leaves.appendChild(l);
     }
   }
 
-  for (let i = 0; i < 90; i++) particles.push(new Particle());
-
-  (function loop() {
-    ctx.clearRect(0, 0, W, H);
-    particles.forEach(p => { p.update(); p.draw(); });
-    ctx.globalAlpha = 1;
-    requestAnimationFrame(loop);
-  })();
-</script>
-
-<script type="module">
-  import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
-  
-  createChat({
-    webhookUrl: 'https://exrenvironmental.app.n8n.cloud/webhook/2565ea2d-fb46-491a-8d37-ee9ace10adbc/chat',
-    initialMessages: ['Hi! I am the AI voice assistant for Chelsea. How can I help you today?'],
-    i18n: {
-      en: {
-        title: 'Chat with AI Assistant',
-        subtitle: 'Ask me anything about our services',
-        footer: '',
-        getStarted: 'Start Chatting',
-        inputPlaceholder: 'Type your question here...'
-      }
+  /* ---- Nav: scroll state, active section, mobile menu ---- */
+  var nav = document.getElementById("nav"), toTop = document.getElementById("toTop");
+  var links = Array.prototype.slice.call(document.querySelectorAll(".nav-links a:not(.btn)"));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute("href")); });
+  var blobs = document.querySelectorAll(".blob");
+  function onScroll(){
+    var y = window.scrollY;
+    nav.classList.toggle("scrolled", y > 30);
+    toTop.classList.toggle("show", y > 600);
+    var current = 0;
+    sections.forEach(function(s, i){ if (s && s.offsetTop - 140 <= y) current = i; });
+    links.forEach(function(a, i){ a.classList.toggle("active", i === current); });
+    if (!reduceMotion && y < window.innerHeight){
+      blobs.forEach(function(b){ b.style.translate = "0 " + (y * parseFloat(b.dataset.speed)) + "px"; });
     }
+  }
+  window.addEventListener("scroll", onScroll, {passive:true}); onScroll();
+  toTop.addEventListener("click", function(){ window.scrollTo({top:0, behavior: reduceMotion ? "auto" : "smooth"}); });
+
+  var toggle = document.getElementById("navToggle"), menu = document.getElementById("navLinks");
+  toggle.addEventListener("click", function(){
+    var open = menu.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", open);
+    toggle.innerHTML = open ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
+  });
+  menu.querySelectorAll("a").forEach(function(a){ a.addEventListener("click", function(){
+    menu.classList.remove("open"); toggle.setAttribute("aria-expanded", false);
+    toggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+  });});
+
+  /* ---- Animated counters ---- */
+  function animateCounter(el){
+    var target = parseInt(el.getAttribute("data-target"), 10), start = null, dur = 1800;
+    if (reduceMotion){ el.textContent = target.toLocaleString(); return; }
+    function step(ts){
+      if (!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1), eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(target * eased).toLocaleString();
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  var cio = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if (e.isIntersecting){ animateCounter(e.target); cio.unobserve(e.target); } });
+  }, {threshold:.5});
+  document.querySelectorAll(".counter").forEach(function(c){ cio.observe(c); });
+
+  /* ---- Testimonials carousel ---- */
+  if (window.Swiper){
+    new Swiper(".swiper", {
+      loop:true, spaceBetween:24, grabCursor:true, autoHeight:false,
+      autoplay: reduceMotion ? false : {delay:5500, disableOnInteraction:false, pauseOnMouseEnter:true},
+      pagination:{el:".swiper-pagination", clickable:true},
+      breakpoints:{0:{slidesPerView:1}, 760:{slidesPerView:2}, 1100:{slidesPerView:3}}
+    });
+  }
+
+  /* ---- Service card "Request service" pre-selects the form ---- */
+  document.querySelectorAll(".more[data-service]").forEach(function(a){
+    a.addEventListener("click", function(){
+      var sel = document.getElementById("service"), want = a.getAttribute("data-service");
+      for (var i = 0; i < sel.options.length; i++){ if (sel.options[i].text === want) sel.selectedIndex = i; }
+    });
   });
 
-  // Action event routing: link button directly to the pop-up panel
-  document.getElementById('voiceBtn').addEventListener('click', function(e) {
-    e.stopPropagation();
-    
-    // Dynamically grab the hidden internal layout trigger button generated by n8n
-    const internalN8nLauncher = document.querySelector('.n8n-chat-widget .n8n-chat-button, .n8n-chat-button');
-    if (internalN8nLauncher) {
-      internalN8nLauncher.click();
-    } else {
-      // Direct widget toggle fallback
-      const directWidgetFrame = document.querySelector('.n8n-chat-widget');
-      if (directWidgetFrame) directWidgetFrame.classList.toggle('n8n-chat-widget-closed');
-    }
+  /* ---- Gallery lightbox ---- */
+  var items = Array.prototype.slice.call(document.querySelectorAll(".g-item"));
+  var lb = document.getElementById("lightbox"), lbV = document.getElementById("lbVisual"),
+      lbT = document.getElementById("lbTitle"), lbD = document.getElementById("lbDesc"), idx = 0, lastFocus = null;
+  function show(i){
+    idx = (i + items.length) % items.length;
+    var it = items[idx], img = it.querySelector("img"), fill = it.querySelector(".g-fill");
+    lbV.style.background = fill ? getComputedStyle(fill).backgroundImage : "";
+    lbV.innerHTML = img ? '<img src="' + img.getAttribute("src") + '" alt="' + (img.getAttribute("alt") || "") + '">'
+                        : '<i class="fa-solid ' + it.dataset.icon + '"></i>';
+    lbT.textContent = it.dataset.title.replace(/&amp;/g, "&");
+    lbD.textContent = it.dataset.desc;
+  }
+  function openLB(i){ lastFocus = document.activeElement; show(i); lb.classList.add("open"); document.body.style.overflow = "hidden"; document.getElementById("lbClose").focus(); }
+  function closeLB(){ lb.classList.remove("open"); document.body.style.overflow = ""; if (lastFocus) lastFocus.focus(); }
+  items.forEach(function(it, i){ it.addEventListener("click", function(){ openLB(i); }); });
+  document.getElementById("lbClose").addEventListener("click", closeLB);
+  document.getElementById("lbPrev").addEventListener("click", function(){ show(idx - 1); });
+  document.getElementById("lbNext").addEventListener("click", function(){ show(idx + 1); });
+  lb.addEventListener("click", function(e){ if (e.target === lb) closeLB(); });
+  document.addEventListener("keydown", function(e){
+    if (!lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLB();
+    if (e.key === "ArrowLeft") show(idx - 1);
+    if (e.key === "ArrowRight") show(idx + 1);
   });
+
+  /* ---- Quote form → pre-filled email (no backend) ---- */
+  var form = document.getElementById("quoteForm"), status = document.getElementById("formStatus");
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var f = form.elements;
+    if (!f.name.value.trim() || !f.email.value.trim() || !f.email.checkValidity()){
+      status.style.display = "block"; status.style.color = "var(--clay-dark)";
+      status.textContent = "Please add your name and a valid email so we can reply.";
+      return;
+    }
+    var subject = "Quote request: " + f.service.value + (f.company.value ? " (" + f.company.value + ")" : "");
+    var body = "Name: " + f.name.value + "\nCompany: " + f.company.value + "\nEmail: " + f.email.value +
+               "\nPhone: " + f.phone.value + "\nService: " + f.service.value + "\nCounty: " + f.county.value +
+               "\n\nMessage:\n" + f.message.value;
+    window.location.href = "mailto:nwilson@exrmedwaste.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+    status.style.display = "block"; status.style.color = "var(--forest)";
+    status.textContent = "Opening your email app… If nothing happens, email us at nwilson@exrmedwaste.com or call (818) 882-8897.";
+  });
+})();
 </script>
 </body>
 </html>
